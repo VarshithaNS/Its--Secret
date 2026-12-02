@@ -1,10 +1,167 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Last Exam Wishes</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>All the Best, Champs!</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe0e9, #e5e4ff, #fff0d9);
+    overflow-x: hidden;
+}
+
+.card {
+    max-width: 650px;
+    width: 100%;
+    background: rgba(255,255,255,0.88);
+    padding: 40px 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(120,80,120,0.15);
+    animation: appear 1s ease;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #c45b87;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.message {
+    color: #51445b;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.message p {
+    margin-bottom: 18px;
+}
+
+.final {
+    color: #d34f7d;
+    font-weight: bold;
+    font-size: 21px;
+    margin-top: 25px;
+}
+
+.footer {
+    color: #a17b99;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    animation: float 8s linear infinite;
+    opacity: 0.6;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.heart:nth-child(2) { left: 15%; animation-delay: 1s; }
+.heart:nth-child(3) { left: 80%; animation-delay: 3s; }
+.heart:nth-child(4) { left: 50%; animation-delay: 5s; }
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% { opacity: 0.7; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 480px) {
+    .card {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .message {
+        font-size: 16px;
+    }
+
+    .final {
+        font-size: 19px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>Welcome Students!</h1>
-    <p>Something special is waiting for you!</p>
+
+<div class="heart">❤️</div>
+<div class="heart">💕</div>
+<div class="heart">💗</div>
+<div class="heart">💖</div>
+
+<div class="card">
+
+    <h1>Hey guys! 😍</h1>
+
+    <div class="message">
+
+        <p>
+        Finally, the exam day is here!
+        Don't get nervous or panic.
+        Just stay cool, believe in yourself,
+        and give your best. Read every question
+        carefully and write confidently.
+        </p>
+
+        <p>
+        And remember, I want to see all those
+        smiling faces after the exam! 😁
+        </p>
+
+        <div class="final">
+        All the very best, my dear champs!
+        Go rock it! ❤️
+        </div>
+
+    </div>
+
+    <div class="footer">
+        With lots of wishes and best regards! 🌸
+    </div>
+
+</div>
+
 </body>
 </html>
